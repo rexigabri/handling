@@ -1,0 +1,42 @@
+# Writing details into file
+file = open("student.txt", "w")
+
+file.write("Name: " + name + "\n")
+file.write("Age: " + age + "\n")
+file.write("Course: " + course + "\n")
+
+file.close()
+
+# Reading details from file
+file = open("student.txt", "r")
+
+print("\nStudent Details:")
+print(file.read())
+
+file.close()
+
+
+# Multiple Lines
+
+file = open("notes.txt", "w")# Creating and writing into file
+
+file.write("Python is a programming language.\n")
+file.write("Python is easy to learn.\n")
+file.write("Lists store multiple values.\n")
+file.write("File handling is useful.\n")
+file.write("Exception handling manages errors.\n")
+
+file.close()
+
+file = open("notes.txt", "r")# Reading the file
+
+content = file.readlines()
+
+print("The sentences are:")
+
+for line in content:
+    print(line, end="")
+
+print("\nTotal number of lines:", len(content))# Counting lines
+
+file.close()

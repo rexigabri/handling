@@ -1,0 +1,12 @@
+# List Index Handling
+students = ["Rexi", "Anu", "David", "John", "Priya"]
+
+try:
+    index = int(input("Enter the index number: "))
+    print("Student name:", students[index])
+
+except IndexError:
+    print("Error: Invalid index! Enter a number between 0 and 4.")
+
+except ValueError:
+    print("Error: Please enter a valid integer.")
